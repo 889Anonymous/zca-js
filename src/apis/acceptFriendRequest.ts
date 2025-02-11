@@ -32,3 +32,9 @@ export const acceptFriendRequestFactory = apiFactory<AcceptFriendRequestResponse
         return utils.resolve(response);
     };
 });
+
+// Cho mình xin hỏi về chức năng của hook acceptFriendRequest()
+// mình đã làm qua phần login (đã lấy được message từ user khác nhắn đến user đang login)
+// tuy nhiên khi có 1 user khác gởi lời mời kết bạn đến, mình chưa lấy được userId từ người gởi action kết bạn.
+// hiện tại chỉ lấy được trong  api.listener.on("message", (message) => { //TODO}
+// rất mong nhạn được sự gợi ý đến từ chính chủ.
